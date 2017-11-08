@@ -2,7 +2,6 @@ The [README](https://github.com/robweber/xbmcbackup/blob/master/README.md) file 
 
 * [Configuration](https://github.com/robweber/xbmcbackup/wiki/Configuration) - basic settings configuration
 * Scheduling
-* Dropbox
-* Google Drive
+* [Cloud Storage](https://github.com/robweber/xbmcbackup/wiki/Cloud-Storage)
 * [Scripting](https://github.com/robweber/xbmcbackup/wiki/Scripting) - you can script backups with JSON-RPC from other addons, or kick them off from a process running on another computer with an http call. 
 * [FAQ](https://github.com/robweber/xbmcbackup/wiki/FAQ)
