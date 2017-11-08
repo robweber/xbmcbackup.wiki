@@ -16,8 +16,8 @@ Here is where you setup the remote path the backup files will be copied to. Each
 
 * Browse Path - just browse for a path that Kodi can see via the normal network browser. 
 * Type Path - similar to browsing but you type the full path, including "smb://" or "nfs://" protocols as appropriate. See the [Kodi file sharing](http://kodi.wiki/view/File_sharing) page for more info on how to setup file share strings correctly. 
-* Dropbox - link the addon to your Dropbox account, see more info below on this. 
-* Google Drive - link the addon to your Google Drive account, see more info below on this. 
+* Dropbox - link the addon to your Dropbox account, see the [Dropbox page] (https://github.com/robweber/xbmcbackup/wiki/Dropbox) for more info on this
+* Google Drive - link the addon to your Google Drive account, see the [Google Drive page](https://github.com/robweber/xbmcbackup/wiki/Google-Drive) for more info on this.
 
 ### File Selection Options
 
