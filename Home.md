@@ -1,0 +1,8 @@
+The [README](https://github.com/robweber/xbmcbackup/blob/master/README.md) file as getting a bit long so some of the longer parts are being brought in here. 
+
+* Configuration
+* Scheduling
+* Dropbox
+* Google Drive
+* Scripting
+* FAQ
