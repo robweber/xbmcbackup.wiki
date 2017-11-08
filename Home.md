@@ -5,4 +5,4 @@ The [README](https://github.com/robweber/xbmcbackup/blob/master/README.md) file 
 * Dropbox
 * Google Drive
 * Scripting
-* FAQ
+* [FAQ](https://github.com/robweber/xbmcbackup/wiki/FAQ)
