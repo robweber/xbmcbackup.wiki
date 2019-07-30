@@ -78,4 +78,4 @@ Scripting works the exact same way as outlined in the [Scripting](https://github
 
 ```
 
-*Note the pipe (|) between each set name*
+*Note the pipe ( | ) between each set name*
