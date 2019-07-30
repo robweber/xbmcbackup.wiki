@@ -1,6 +1,6 @@
 These are instructions for the new Beta version of the Backup Addon. This is not in the official Kodi repo yet, but for the brave souls testing it here are some instructions. 
 
-__Beware your old archive files created with previous versions of the Backup Addon are not compatible.__
+__Beware your old archive files created with previous versions of the Backup Addon are not compatible. Also be sure to uninstall other versions of the addon before testing.__
 
 ### [Download Here](https://github.com/robweber/xbmcbackup/archive/krypton.zip)!
 
