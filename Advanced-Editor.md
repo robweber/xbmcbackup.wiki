@@ -1,0 +1,1 @@
+The Advanced Editor is available in Backup 1.5.0 and greater.
