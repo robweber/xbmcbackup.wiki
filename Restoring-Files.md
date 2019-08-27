@@ -2,7 +2,7 @@
 ## Selecting Files
 When selecting Restore you'll get a selection of backup files within your remote directory. After selecting your backup you'll see a Backup Set selection browser _(version 1.5.0 or greater)_. This will show the name of each set in whatever backup you've chosen. This is a multi-selection box. You can select them all or just a particular one. Once selected the restore process will restore these files only. Versions older than 1.5.0 will restore everything in the backup you've selected. 
 
-![](https://github.com/robweber/xbmcbackup/blob/master/resources/images/screenshot4.PNG)
+![](https://github.com/robweber/xbmcbackup/blob/master/resources/images/screenshot4.png)
 
 During the restore process there are a few checks and post-run procedures to know about. 
 
