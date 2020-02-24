@@ -21,6 +21,8 @@ Here is where you setup the remote path the backup files will be copied to. Each
 * Dropbox - link the addon to your Dropbox account, see the [Dropbox page](https://github.com/robweber/xbmcbackup/wiki/Dropbox) for more info on this
 * Google Drive - link the addon to your Google Drive account, see the [Google Drive page](https://github.com/robweber/xbmcbackup/wiki/Google-Drive) for more info on this.
 
+__Please Note__: The Backup addon manages all files/folders under the chosen directory. It will read/write/delete files and folders from here as needed to create backups and keep your retention policies. If you add additional files and folders to this subdirectory you may experience issues. You are better off creating a separate directory for this addon within your chosen folder than choosing a folder with other information in it. 
+
 ### File Selection Options
 
 You can select files via a Simple or [Advanced Editor](https://github.com/robweber/xbmcbackup/wiki/Advanced-Editor). Using the simple editor you can select from common Kodi folders that you would like to be backed up. Both of these options work off a [JSON config file](https://github.com/robweber/xbmcbackup/wiki/Sample-Custom-File) stored in the addon_data folder. Below is a breakdown of the file selection options available. More information about Kodi file paths can be found on [the wiki](http://kodi.wiki/view/Special_protocol)
