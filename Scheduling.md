@@ -4,4 +4,4 @@ The setting to run when a backup is missed will kick off a backup as soon as Kod
 
 When using the "Shutdown" function this will call Kodi's Shutdown method as defined in System Settings -> Power Saving -> Shutdown Function. This can be simply exiting Kodi, hibernating, or shutting down your htpc. 
 
-![](https://github.com/robweber/xbmcbackup/blob/master/resources/images/screenshot2.png)
+![](https://github.com/robweber/xbmcbackup/blob/master/screenshots/screenshot2.jpg)
