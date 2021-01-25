@@ -22,7 +22,7 @@ Here is where you setup the remote path the backup files will be copied to. Each
 * Browse Path - just browse for a path that Kodi can see via the normal network browser. 
 * Type Path - similar to browsing but you type the full path, including "smb://" or "nfs://" protocols as appropriate. See the [Kodi file sharing](http://kodi.wiki/view/File_sharing) page for more info on how to setup file share strings correctly. 
 * Dropbox - link the addon to your Dropbox account, see the [Dropbox page](https://github.com/robweber/xbmcbackup/wiki/Dropbox) for more info on this
-* Google Drive - link the addon to your Google Drive account, see the [Google Drive page](https://github.com/robweber/xbmcbackup/wiki/Google-Drive) for more info on this.
+* Google Drive - link the addon to your Google Drive account, see the [Google Drive page](https://github.com/robweber/xbmcbackup/wiki/Google-Drive) for more info on this. _Note this option only exists on Leia (v18) and lower version of Kodi_
 
 __Please Note__: The Backup addon manages all files/folders under the chosen directory. It will read/write/delete files and folders from here as needed to create backups and keep your retention policies. If you add additional files and folders to this subdirectory you may experience issues. You are better off creating a separate directory for this addon within your chosen folder than choosing a folder with other information in it. 
 
